@@ -1,0 +1,64 @@
+
+__pycache__/
+
+
+# Virtual Environments
+
+venv/
+env/
+ENV/
+.venv/
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep sample databases if needed
+# !sample_vocabulary.db
+
+
+*.log
+
+
+.vscode/
+
+
+.idea/
+
+
+.DS_Store
+
+
+
+
+build/
+dist/
+*.egg-info/
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+user_data/
+exports/
+backups/
+
+reports/
+charts/
+*.pdf
+*.xlsx
+
+
+tts_cache/
+audio_cache/
+
+# Temporary Files
+
+tmp/
+temp/
